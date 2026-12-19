@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "freemenu",
+  "version": "${version}",
+  "name": "FreeMenu",
+  "description": "Kostenloses Client-Menü: Skins, Capes, Emotes, Pack-Creator, Pack-Mixer, Accessoires.",
+  "environment": "client",
+  "entrypoints": { "client": ["de.freemenu.FreeMenuClient"] },
+  "mixins": ["freemenu.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "~1.21.11", "fabric-api": "*" }
+}
